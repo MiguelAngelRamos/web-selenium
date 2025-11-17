@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica de Automatización Avanzada</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sandbox de Pruebas Selenium + BDD</h1>
+        <p id="welcome-msg">Entorno para prácticas avanzadas.</p>
+    </header>
+
+    <main>
+        <section id="section-alerts" class="card">
+            <h2>1. Alertas y Popups</h2>
+            <p>Prueba el manejo de diferentes tipos de alertas nativas.</p>
+            <div class="button-group">
+                <button id="btn-alert" onclick="triggerAlert()">Mostrar Alert</button>
+                <button id="btn-confirm" onclick="triggerConfirm()">Mostrar Confirm</button>
+                <button id="btn-prompt" onclick="triggerPrompt()">Mostrar Prompt</button>
+            </div>
+            <p id="alert-result" class="hidden">Esperando acción...</p>
+        </section>
+
+        <section id="section-windows" class="card">
+            <h2>2. Ventanas Múltiples</h2>
+            <p>Manejo de cambio de foco entre pestañas/ventanas.</p>
+            <button id="btn-new-window">Abrir Nueva Ventana</button>
+        </section>
+
+        <section id="section-iframes" class="card">
+            <h2>3. Iframes</h2>
+            <p>Interactuar con elementos dentro de otro contexto HTML.</p>
+            <iframe src="iframe.html" id="test-iframe" name="test-iframe" width="100%" height="200px"></iframe>
+        </section>
+
+        <section id="section-files" class="card">
+            <h2>4. Archivos</h2>
+            
+            <div class="file-task">
+                <h3>Subida (Upload)</h3>
+                <input type="file" id="file-upload">
+                <button id="btn-upload" onclick="mockUpload()">Simular Subida</button>
+                <p id="upload-status"></p>
+            </div>
+
+            <div class="file-task">
+                <h3>Descarga (Download)</h3>
+                <p>Genera un archivo dinámicamente para probar la descarga.</p>
+                <button id="btn-download">Descargar Reporte Texto</button>
+            </div>
+        </section>
+
+        <section id="section-login" class="card">
+            <h2>5. Login (Datos Parametrizados)</h2>
+            <p>Usa este formulario para probar diferentes juegos de datos (Data Driven Testing).</p>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username">Usuario:</label>
+                    <input type="text" id="username" name="username" placeholder="ej: admin">
+                </div>
+                <div class="form-group">
+                    <label for="password">Contraseña:</label>
+                    <input type="password" id="password" name="password">
+                </div>
+                <button type="submit" id="btn-login">Iniciar Sesión</button>
+            </form>
+            <p id="login-status"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
